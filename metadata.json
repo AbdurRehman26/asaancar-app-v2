@@ -1,0 +1,7 @@
+{
+  "name": "AsaanCar - Reliable Commute",
+  "description": "A high-fidelity pick & drop service application for reliable door-to-door commuting, featuring offering management, real-time chat, and multi-step offering creation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
